@@ -1,0 +1,2 @@
+# owlsmid-buildfire-plugin
+PluginSMID
